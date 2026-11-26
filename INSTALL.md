@@ -157,7 +157,7 @@ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DANTITOTEM_JUCE_PATH=/path/to/JU
 cmake --build build --target AntitotemSimpleSequencerApp -j"$(nproc)"
 cd build
 cpack -G DEB
-sudo dpkg -i antitotem-0.1.0-Linux.deb
+sudo dpkg -i antitotem-0.3.1-Linux.deb
 sudo apt-get install -f   # resolves any missing dependency automatically
 ```
 
@@ -379,7 +379,7 @@ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DANTITOTEM_JUCE_PATH=/caminho/pa
 cmake --build build --target AntitotemSimpleSequencerApp -j"$(nproc)"
 cd build
 cpack -G DEB
-sudo dpkg -i antitotem-0.1.0-Linux.deb
+sudo dpkg -i antitotem-0.3.1-Linux.deb
 sudo apt-get install -f   # resolve automaticamente qualquer dependência faltando
 ```
 
